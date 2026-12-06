@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef } from "react";
-import { motion, Variants } from "framer-motion";
+import { motion } from "framer-motion";
 import Link from "next/link";
 import HeroVisual from "./HeroVisual";
 
@@ -186,7 +186,7 @@ export default function HeroSection() {
             </Link>
 
             <a
-              href="/resume.pdf"
+              href="/Resume_Mominul_Islam_Sharon_Full_Stack_Developer.pdf"
               download
               style={{
                 padding: "12px 24px",
